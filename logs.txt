@@ -1,0 +1,6 @@
+2026-06-05 16:05:59 - person detected
+2026-06-05 16:06:13 - person detected
+2026-06-05 16:06:14 - person detected
+2026-06-05 16:06:16 - person detected
+2026-06-05 16:06:19 - person detected
+2026-06-05 16:09:53 - person detected
